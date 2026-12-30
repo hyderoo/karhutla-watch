@@ -10,7 +10,7 @@ export default defineConfig({
   workers: 1,
   reporter: process.env.CI ? [['html', { open: 'never' }], ['list']] : [['list']],
   use: {
-    baseURL: process.env.E2E_BASE_URL ?? 'https://karhutla-watch.vercel.app',
+    baseURL: process.env.E2E_BASE_URL ?? 'https://karhutlawatch.web.id',
     viewport: { width: 1280, height: 800 },
     actionTimeout: 15_000,
   },
